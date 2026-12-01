@@ -1,0 +1,6 @@
+Fichier: Car340581-2026-Pass1-Z5-PaRecPR1925645_20260507_212418.wav
+------
+T0 (réel): 04s949.3ms
+FME (FFT,Hann): 0 kHz
+Fréquence pointée: 78.93 kHz
+------

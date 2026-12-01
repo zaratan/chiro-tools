@@ -1,0 +1,10 @@
+schema = 1
+issues_repo = "zaratan/chiro-tools"
+worktrees_dir = "~/Projects/chiro-tools-wt"
+base = "origin/main"
+bootstrap = "pnpm install --frozen-lockfile && pnpm build:worker"
+check = "test -d node_modules && test -f src/lib/audio/splitWorker.bundled.mjs"
+
+[project]
+owner = "zaratan"
+number = 6
